@@ -1,0 +1,22 @@
+{
+  "name": "number-sequence-game",
+  "version": "1.0.0",
+  "description": "3-player number sequence game interaction script",
+  "main": "script.js",
+  "scripts": {
+    "start": "node script.js",
+    "game": "node script.js",
+    "test": "node test.js",
+    "play": "node playMove.js",
+    "auto": "node autoPlay.js",
+    "auto:single": "node autoPlay.js 1",
+    "auto:multiple": "node autoPlay.js 5"
+  },
+  "keywords": ["ethereum", "smart-contract", "game"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.7.1",
+    "dotenv": "^16.0.3"
+  }
+}

@@ -212,7 +212,7 @@ async function main() {
   // Change the parameters as needed:
   // - First parameter: number of games to play
   // - Second parameter: delay in milliseconds between moves
-  await autoPlay(3, 1500);
+  await autoPlay(60, 1500);
 }
 
 main().catch(console.error);
